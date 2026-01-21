@@ -3,7 +3,7 @@
  * Plugin Name: Matric Importer (CSV chunked) - v2
  * Description: Admin CSV importer for matric results (chunked AJAX import). Supports up to 12 subjects. Safe, resumable, and header-aware.
  * Version: 2.0
- * Author: You
+ * Author: Siyabonga Majola
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
